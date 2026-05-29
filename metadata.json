@@ -1,0 +1,6 @@
+{
+  "name": "Pattarakit Accounting",
+  "description": "A premium, single-page marketing website for a Thai accounting firm featuring an AI Package Advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
